@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0d0c0e">
+    <title>Вібрації та шуми — фізика</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <span id="loaderNumber">00</span>
+            <div class="loader-track"><div></div></div>
+            <p>ЗАВАНТАЖЕННЯ ДОСЛІДЖЕННЯ</p>
+        </div>
+    </div>
+
+    <div class="noise-overlay"></div>
+    <div class="cursor-glow"></div>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-shade"></div>
+
+            <header class="hero-header">
+                <span>PHYSICS PROJECT</span>
+                <span>ВАЙДА ВЕРОНІКА / 2026</span>
+            </header>
+
+            <div class="hero-main">
+                <div class="hero-kicker reveal">
+                    <span class="kicker-line"></span>
+                    ДОСЛІДЖЕННЯ НЕВИДИМОГО СВІТУ
+                </div>
+
+                <h1 class="hero-title reveal">
+                    Вібрації
+                    <span>та <i>шуми.</i></span>
+                </h1>
+
+                <div class="hero-description reveal">
+                    <p>
+                        Невидимі коливання, які оточують нас щодня
+                        та впливають на життя всього живого.
+                    </p>
+                    <div class="hero-author">
+                        <span>АВТОРКА ПРОЄКТУ</span>
+                        <strong>Вайда Вероніка Михайлівна</strong>
+                    </div>
+                </div>
+
+                <a href="#intro" class="hero-link reveal">
+                    <span>ДОСЛІДИТИ ТЕМУ</span>
+                    <span class="hero-link-arrow">↓</span>
+                </a>
+            </div>
+
+            <div class="hero-bottom">
+                <span>ЗВУК — ЦЕ ЕНЕРГІЯ</span>
+                <span>01 — 13</span>
+            </div>
+
+            <div class="hero-side-text">SOUND / VIBRATION / FREQUENCY</div>
+        </section>
+
+        <section class="intro section" id="intro">
+            <div class="section-top reveal">
+                <span>01 / ВСТУП</span>
+                <span>НЕВИДИМИЙ СВІТ</span>
+            </div>
+
+            <div class="intro-grid">
+                <div class="intro-title reveal">
+                    <span class="eyebrow">МИ ЖИВЕМО СЕРЕД ЗВУКІВ</span>
+                    <h2>
+                        Ми чуємо
+                        <i>більше,</i>
+                        ніж бачимо.
+                    </h2>
+                </div>
+
+                <div class="intro-copy reveal">
+                    <p>
+                        Щодня нас оточують звуки та вібрації.
+                        Вони виникають під час руху транспорту,
+                        роботи механізмів, музики та природних процесів.
+                    </p>
+                    <p>
+                        Одні коливання ми можемо почути,
+                        інші залишаються непомітними для людського
+                        слуху. Проте всі вони є частиною фізичного
+                        світу, який нас оточує.
+                    </p>
+                    <span class="intro-index">THE INVISIBLE WORLD / 001</span>
+                </div>
+            </div>
+
+            <div class="intro-photo reveal">
+                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2000&q=85" alt="Нічне небо">
+                <div class="photo-overlay"></div>
+                <div class="photo-caption">
+                    <span>ПРИРОДА / НАВКОЛИШНЄ СЕРЕДОВИЩЕ</span>
+                    <span>СВІТ КОЛИВАНЬ</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="wave-section">
+            <div class="wave-glow"></div>
+
+            <div class="wave-content">
+                <span class="eyebrow reveal">PHYSICAL PHENOMENON / 002</span>
+                <h2 class="reveal">
+                    Кожен звук —
+                    <i>це хвиля.</i>
+                </h2>
+                <p class="reveal">
+                    Звук поширюється у вигляді механічних хвиль,
+                    передаючи енергію через пружне середовище.
+                </p>
+
+                <div class="wave-visual reveal" id="waveVisual">
+                    <div class="wave-line"></div>
+                    <div class="wave-line wave-line-two"></div>
+                    <div class="wave-line wave-line-three"></div>
+                </div>
+
+                <button class="wave-button" id="waveButton">
+                    ЗАПУСТИТИ КОЛИВАННЯ <span>↗</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="vibrations section">
+            <div class="section-top reveal">
+                <span>02 / ОСНОВИ ФІЗИКИ</span>
+                <span>MECHANICAL VIBRATIONS</span>
+            </div>
+
+            <div class="vibration-heading reveal">
+                <span class="eyebrow">ПОЧАТОК УСЬОГО</span>
+                <h2>Що таке <i>вібрації?</i></h2>
+            </div>
+
+            <div class="vibration-grid">
+                <div class="vibration-image reveal">
+                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1200&q=85" alt="Музичне обладнання">
+                    <span>FIG. 01 / OSCILLATION</span>
+                </div>
+
+                <div class="vibration-description reveal">
+                    <h3>Механічні коливання</h3>
+                    <p>
+                        Вібрації — це механічні коливання тіл або
+                        їхніх частин навколо положення рівноваги.
+                        Вони можуть виникати внаслідок дії сили,
+                        руху механізмів або зовнішнього впливу.
+                    </p>
+                    <p>
+                        Основними характеристиками коливань є
+                        амплітуда, частота та період.
+                    </p>
+
+                    <div class="physics-parameters">
+                        <div><strong>A</strong><span>Амплітуда</span></div>
+                        <div><strong>f</strong><span>Частота</span></div>
+                        <div><strong>T</strong><span>Період</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="noise-section">
+            <div class="noise-bg"></div>
+            <div class="noise-shade"></div>
+
+            <div class="noise-content">
+                <span class="eyebrow reveal">THE OTHER SIDE OF SOUND / 003</span>
+                <h2 class="reveal">
+                    Коли звук
+                    стає <i>шумом.</i>
+                </h2>
+                <p class="reveal">
+                    Шум — це сукупність звуків різної частоти
+                    та інтенсивності, які часто є небажаними
+                    й можуть заважати людині.
+                </p>
+                <div class="noise-signature reveal">
+                    <span>ШУМОВЕ ЗАБРУДНЕННЯ</span>
+                    <strong>НЕВИДИМА ПРОБЛЕМА СУЧАСНОСТІ</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="sources section">
+            <div class="section-top reveal">
+                <span>03 / ДЖЕРЕЛА ШУМУ</span>
+                <span>THE WORLD AROUND US</span>
+            </div>
+
+            <div class="sources-heading reveal">
+                <h2>Світ, який <i>звучить.</i></h2>
+                <p>
+                    Джерела шуму зустрічаються майже всюди:
+                    у містах, природі, транспорті та промисловості.
+                </p>
+            </div>
+
+            <div class="source-grid">
+                <article class="source-card reveal">
+                    <div class="source-image">
+                        <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=85" alt="Транспорт">
+                        <span>01</span>
+                    </div>
+                    <div class="source-info">
+                        <h3>Транспорт</h3>
+                        <p>
+                            Автомобілі, літаки, поїзди та інші
+                            транспортні засоби створюють шум
+                            і механічні вібрації.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="source-card reveal">
+                    <div class="source-image">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=85" alt="Промисловість">
+                        <span>02</span>
+                    </div>
+                    <div class="source-info">
+                        <h3>Промисловість</h3>
+                        <p>
+                            Робота двигунів, верстатів та виробничого
+                            обладнання супроводжується вібраціями.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="source-card reveal">
+                    <div class="source-image">
+                        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=85" alt="Природа">
+                        <span>03</span>
+                    </div>
+                    <div class="source-info">
+                        <h3>Природа</h3>
+                        <p>
+                            Грім, вітер, землетруси та інші
+                            природні явища також супроводжуються
+                            коливаннями.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="impact-section">
+            <div class="impact-bg"></div>
+            <div class="impact-shade"></div>
+
+            <div class="impact-content">
+                <span class="eyebrow reveal">LIVING ORGANISMS / 004</span>
+                <h2 class="reveal">
+                    Звук впливає
+                    <i>на життя.</i>
+                </h2>
+                <p class="reveal">
+                    Вібрації та шум можуть по-різному впливати
+                    на людей, тварин і рослини. Особливе значення
+                    мають інтенсивність, частота та тривалість впливу.
+                </p>
+            </div>
+        </section>
+
+        <section class="human-section section">
+            <div class="section-top reveal">
+                <span>04 / ВПЛИВ НА ЛЮДИНУ</span>
+                <span>HUMAN ORGANISM</span>
+            </div>
+
+            <div class="human-grid">
+                <div class="human-copy reveal">
+                    <span class="eyebrow">ЛЮДСЬКИЙ ОРГАНІЗМ</span>
+                    <h2>Те, що ми <i>відчуваємо.</i></h2>
+                    <p>
+                        Надмірний шум може негативно впливати
+                        на самопочуття людини. Тривалий вплив
+                        сильного шуму здатний спричиняти втому,
+                        порушення сну, погіршення концентрації
+                        та проблеми зі слухом.
+                    </p>
+
+                    <div class="human-list">
+                        <div><span>01</span><p>Погіршення концентрації уваги</p></div>
+                        <div><span>02</span><p>Порушення сну та відпочинку</p></div>
+                        <div><span>03</span><p>Підвищена втомлюваність</p></div>
+                        <div><span>04</span><p>Ризик погіршення слуху</p></div>
+                    </div>
+                </div>
+
+                <div class="human-image reveal">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&q=85" alt="Відпочинок">
+                    <span>ТИША — ВАЖЛИВА ЧАСТИНА ВІДПОЧИНКУ</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="animals-section">
+            <div class="animals-bg"></div>
+            <div class="animals-shade"></div>
+
+            <div class="animals-content">
+                <span class="eyebrow reveal">NATURE AND ANIMALS / 005</span>
+                <h2 class="reveal">
+                    Вони також
+                    <i>чують світ.</i>
+                </h2>
+                <p class="reveal">
+                    Тварини використовують звуки для спілкування,
+                    орієнтації та пошуку їжі. Шумове забруднення
+                    може заважати цим важливим процесам,
+                    змінюючи їхню поведінку.
+                </p>
+            </div>
+        </section>
+
+        <section class="ultrasound-section section">
+            <div class="section-top reveal">
+                <span>05 / УЛЬТРАЗВУК</span>
+                <span>BEYOND HUMAN HEARING</span>
+            </div>
+
+            <div class="ultrasound-heading reveal">
+                <span class="eyebrow">ЗВУК, ЯКОГО МИ НЕ ЧУЄМО</span>
+                <h2>За межами <i>слуху.</i></h2>
+                <p>
+                    Ультразвук має частоту понад 20 000 Гц.
+                    Людина зазвичай не може його чути, проте
+                    він широко використовується в медицині,
+                    промисловості та техніці.
+                </p>
+            </div>
+
+            <div class="ultrasound-grid">
+                <div class="ultrasound-image reveal">
+                    <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1200&q=85" alt="Медичне обладнання">
+                </div>
+
+                <div class="ultrasound-info">
+                    <article class="ultrasound-item reveal">
+                        <span>01 / МЕДИЦИНА</span>
+                        <h3>Ультразвукова діагностика</h3>
+                        <p>
+                            Використовується для отримання зображень
+                            внутрішніх органів та спостереження
+                            за розвитком плода.
+                        </p>
+                    </article>
+
+                    <article class="ultrasound-item reveal">
+                        <span>02 / ТЕХНІКА</span>
+                        <h3>Промисловий контроль</h3>
+                        <p>
+                            Допомагає виявляти внутрішні дефекти
+                            матеріалів та перевіряти якість конструкцій.
+                        </p>
+                    </article>
+
+                    <article class="ultrasound-item reveal">
+                        <span>03 / НАУКА</span>
+                        <h3>Дослідження середовища</h3>
+                        <p>
+                            Використовується для вивчення властивостей
+                            матеріалів і фізичних процесів.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="infra-section">
+            <div class="infra-bg"></div>
+            <div class="infra-shade"></div>
+
+            <div class="infra-content">
+                <span class="eyebrow reveal">LOW FREQUENCY / 006</span>
+                <h2 class="reveal">
+                    Інфразвук.
+                    <i>Невидимі коливання.</i>
+                </h2>
+                <p class="reveal">
+                    Інфразвук — це механічні хвилі з частотою
+                    нижче 20 Гц. Він виникає під час деяких
+                    природних явищ, роботи великих механізмів
+                    та руху транспорту.
+                </p>
+                <div class="infra-frequency reveal">
+                    <strong>&lt; 20 <span>Гц</span></strong>
+                    <p>Частота інфразвукових коливань</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="protection-section section">
+            <div class="section-top reveal">
+                <span>06 / ЗАХИСТ ВІД ШУМУ</span>
+                <span>HEALTH AND ENVIRONMENT</span>
+            </div>
+
+            <div class="protection-heading reveal">
+                <span class="eyebrow">ВІД ФІЗИКИ ДО ПОВСЯКДЕННОГО ЖИТТЯ</span>
+                <h2>Тиша починається <i>з нас.</i></h2>
+                <p>
+                    Зменшення шумового забруднення допомагає
+                    створювати комфортніше та безпечніше
+                    середовище для людей і тварин.
+                </p>
+            </div>
+
+            <div class="protection-grid">
+                <article class="protection-item reveal">
+                    <span>01</span>
+                    <h3>Звукоізоляція</h3>
+                    <p>Використання матеріалів, які зменшують проникнення звуку.</p>
+                </article>
+
+                <article class="protection-item reveal">
+                    <span>02</span>
+                    <h3>Зелені зони</h3>
+                    <p>Створення парків та зелених насаджень у міському середовищі.</p>
+                </article>
+
+                <article class="protection-item reveal">
+                    <span>03</span>
+                    <h3>Контроль шуму</h3>
+                    <p>Вимірювання рівня шумового забруднення та його обмеження.</p>
+                </article>
+
+                <article class="protection-item reveal">
+                    <span>04</span>
+                    <h3>Захист слуху</h3>
+                    <p>Обмеження впливу гучних звуків і використання засобів захисту.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="final-section">
+            <div class="final-bg"></div>
+            <div class="final-shade"></div>
+
+            <div class="final-content">
+                <span class="eyebrow reveal">FINAL THOUGHT / 007</span>
+                <h2 class="reveal">
+                    Почуй світ.
+                    <i>Зрозумій його.</i>
+                </h2>
+                <p class="reveal">
+                    Вібрації та звуки є невід'ємною частиною
+                    нашого життя. Вони мають важливе значення
+                    для природи, науки, техніки та людини.
+                    Розуміння їхньої природи допомагає
+                    використовувати їх із користю та
+                    зменшувати негативний вплив шуму.
+                </p>
+
+                <div class="final-author reveal">
+                    <span>ПРОЄКТ ПІДГОТУВАЛА</span>
+                    <strong>Вайда Вероніка Михайлівна</strong>
+                </div>
+
+                <div class="final-thanks reveal">ДЯКУЮ ЗА УВАГУ</div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-top">
+                <span>PHYSICS / EDUCATIONAL PROJECT</span>
+                <a href="#home">НА ПОЧАТОК ↑</a>
+            </div>
+
+            <div class="footer-title">SOUND <i>&</i> VIBRATION</div>
+
+            <div class="footer-bottom">
+                <span>ВАЙДА ВЕРОНІКА МИХАЙЛІВНА</span>
+                <span>2026</span>
+                <span>УКРАЇНА</span>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
